@@ -155,6 +155,9 @@ fun SettingsScreen(
                     settings.recordAudio,
                 ) { v -> store.update { it.copy(recordAudio = v) } }
                 ToggleRow(stringResource(R.string.grid), null, settings.grid) { v -> store.update { it.copy(grid = v) } }
+                ToggleRow(stringResource(R.string.level), stringResource(R.string.level_summary), settings.level) { v ->
+                    store.update { it.copy(level = v) }
+                }
                 ChoiceRow(
                     title = stringResource(R.string.video_quality),
                     subtitle = null,

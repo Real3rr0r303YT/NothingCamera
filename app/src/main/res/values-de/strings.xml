@@ -17,6 +17,8 @@
     <string name="flash">Blitz</string>
     <string name="timer">Selbstauslöser</string>
     <string name="grid">Raster</string>
+    <string name="level">Wasserwaage</string>
+    <string name="level_summary">Zeigt eine Horizontlinie, die weiß wird, sobald das Handy gerade ist</string>
     <string name="shutter">Foto oder Video aufnehmen</string>
     <string name="switch_camera">Kamera wechseln</string>
     <string name="last_capture">Letzte Aufnahme</string>

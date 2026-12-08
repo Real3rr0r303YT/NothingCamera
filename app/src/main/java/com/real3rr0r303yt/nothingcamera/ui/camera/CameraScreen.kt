@@ -393,6 +393,7 @@ fun CameraScreen(
                     }
                 }
             }
+            if (settings.level) LevelIndicator(Modifier.fillMaxSize())
             focusPoint?.let { p ->
                 Canvas(Modifier.fillMaxSize()) {
                     drawCircle(NothingWhite, radius = 34.dp.toPx(), center = p, style = Stroke(1.5.dp.toPx()))

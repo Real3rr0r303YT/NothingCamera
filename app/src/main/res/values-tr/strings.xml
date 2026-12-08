@@ -17,6 +17,8 @@
     <string name="flash">Flaş</string>
     <string name="timer">Zamanlayıcı</string>
     <string name="grid">Izgara</string>
+    <string name="level">Su terazisi</string>
+    <string name="level_summary">Telefon düz olduğunda beyaza dönen bir ufuk çizgisi gösterir</string>
     <string name="shutter">Fotoğraf veya video çek</string>
     <string name="switch_camera">Kamerayı değiştir</string>
     <string name="last_capture">Son çekim</string>

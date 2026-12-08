@@ -36,6 +36,7 @@ data class Settings(
     val shutterSound: Boolean = true,
     val recordAudio: Boolean = true,
     val grid: Boolean = false,
+    val level: Boolean = false,
     val ratio: Ratio = Ratio.R4_3,
     val videoQuality: VideoQuality = VideoQuality.FHD,
     val videoFps: Int = 30,
@@ -63,6 +64,7 @@ class SettingsStore(context: Context) {
             .putBoolean("shutterSound", next.shutterSound)
             .putBoolean("recordAudio", next.recordAudio)
             .putBoolean("grid", next.grid)
+            .putBoolean("level", next.level)
             .putString("ratio", next.ratio.name)
             .putString("videoQuality", next.videoQuality.name)
             .putInt("videoFps", next.videoFps)
@@ -81,6 +83,7 @@ class SettingsStore(context: Context) {
             shutterSound = prefs.getBoolean("shutterSound", d.shutterSound),
             recordAudio = prefs.getBoolean("recordAudio", d.recordAudio),
             grid = prefs.getBoolean("grid", d.grid),
+            level = prefs.getBoolean("level", d.level),
             ratio = enumOr(prefs.getString("ratio", null), d.ratio),
             videoQuality = enumOr(prefs.getString("videoQuality", null), d.videoQuality),
             videoFps = prefs.getInt("videoFps", d.videoFps).takeIf { it == 30 || it == 60 } ?: 30,
