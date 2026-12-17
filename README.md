@@ -123,3 +123,9 @@ NothingCamera is an unofficial fan project and is not affiliated with Nothing Te
 
 <p align="center"><b>Made by 3rr0r303YT on TikTok</b><br>
 <a href="https://github.com/Real3rr0r303YT">GitHub: Real3rr0r303YT</a> · <a href="https://buymeacoffee.com/3rr0r303yt">☕ Buy Me a Coffee</a></p>
+
+## License
+
+Copyright (C) 2026 Real3rr0r303YT
+
+Licensed under the GNU General Public License v3.0 (GPLv3). See [LICENSE](LICENSE).
